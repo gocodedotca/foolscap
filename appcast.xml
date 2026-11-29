@@ -3,6 +3,19 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.52</title>
+            <pubDate>Sun, 29 Nov 2026 17:29:26 -0400</pubDate>
+            <sparkle:version>327</sparkle:version>
+            <sparkle:shortVersionString>0.9.52</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Research files of any kind.** The Notes and the Story Bible now keep any file, not only pictures and PDFs: an interview recording, a saved web page, a spreadsheet, a video. Choose **File › Import…** or drag files from the Finder onto the binder. Choose one to see it as Quick Look shows it, so sound and video play and spreadsheets and web pages show their contents; **Open in…** opens a copy in its own app, and **Export…** saves a copy elsewhere. Each kind of file has its own icon in the binder, and its card on the corkboard shows its first page or frame. A file over 100 MB asks before it's added, since every device that syncs the project downloads it. Folders and packages can't be kept, and Foolscap says so.
+- **More of a Scrivener project comes across.** Web pages, sound, video and any other research files are now imported with their synopses, notes and statuses, instead of left out; a web page's notes start with the address it was saved from. Files over 500 MB are left out and listed. Scrivener's saved searches of one word become saved searches in Foolscap; the sheet lists any it can't search the same way.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.52/Foolscap-0.9.52.zip" length="22829819" type="application/octet-stream" sparkle:edSignature="FZExqxXF7NQXO8A+B1v78G31xHwNwK0IbQuj3d+HxkncdK20kp1KhkKYH1YjMpb/B9TIcTeT3zrUPkCsKqZmDg=="/>
+        </item>
+        <item>
             <title>0.9.51</title>
             <pubDate>Sat, 28 Nov 2026 21:34:47 -0400</pubDate>
             <sparkle:version>324</sparkle:version>
