@@ -3,6 +3,27 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.51</title>
+            <pubDate>Sat, 28 Nov 2026 21:34:47 -0400</pubDate>
+            <sparkle:version>324</sparkle:version>
+            <sparkle:shortVersionString>0.9.51</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Statuses of your own.** Each project now has its own list of statuses. Choose **Project › Status › Edit Statuses…**, or Edit Statuses… at the foot of any Status menu, to rename them, give them a color and mark, add new ones ("With Editor", "Needs Research"), remove them and put them in order. Renaming a status renames it on every item that has it; removing one asks what its items should be instead. Nothing changes until you click Save, and Undo takes the whole change back. A project starts with To Do, First Draft, Revised and Done, looking as they always have, and Restore Standard Statuses puts them back.
+- **Scrivener's statuses come across.** A Scrivener project's statuses are imported whole, in Scrivener's order and under its names, so none is left out any more. Those Foolscap knows, such as First Draft and Revised Draft, keep Foolscap's marks and colors.
+- **Saved searches.** A search you come back to (everything still To Do, one character's scenes, every "lamp" in the text) can be kept under a name: click **Save Search…** under the search options, or choose **Edit › Find › Save Search…**. Saved searches are listed under **Saved Searches** at the foot of the sidebar and in the Go menu; click one to run it again. They look afresh each time, so they're always up to date. Change one and click **Update**, or **Save as New…** to keep both; rename, reorder and delete them from the ⋯ button on each row. They're kept in the project, so they're on every Mac.
+- **Seeing what a search found together.** Press ⌘A in the search results, or Shift- or Command-click them, to choose those items in the binder and see them together as cards, an outline or one text.
+- **Every device needs this version.** Once a project has been saved by this version, earlier versions of Foolscap won't open it, on the Mac or on an iPad or iPhone, so they can't quietly lose its statuses. Update Foolscap everywhere you write before opening your projects.
+- **⋯ buttons for what was only in Control-click menus.** Comments, Bookmarks and Snapshots in the inspector each have a **⋯** button on the row under the pointer and on the row chosen, as the binder does; a chosen card on the corkboard has one at its top right, and a chosen row in the outline at the end of its title. Click it for the same menu as Control-clicking: Delete Comment, Delete Bookmark, Rename, Make Footnote, Show Changes in Text, Status, Move to Trash and the rest, so you don't need to know to Control-click.
+
+## Fixes
+
+- **Snapshot names cut short.** A snapshot's name in the Snapshots list could be cut off ("Nov 28…") with room to spare. It now uses the width of the list.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.51/Foolscap-0.9.51.zip" length="22755518" type="application/octet-stream" sparkle:edSignature="SDg+gk2Tq/ff4717dO+LmeBw3DUI+e+goouHOzHT1wTjHqSQzqeOrXeB7UeFj+axXseqc/t8z6CvgLwSyyRJCQ=="/>
+        </item>
+        <item>
             <title>0.9.50</title>
             <pubDate>Sat, 28 Nov 2026 12:32:09 -0400</pubDate>
             <sparkle:version>320</sparkle:version>
