@@ -3,6 +3,30 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.53</title>
+            <pubDate>Tue, 01 Dec 2026 12:55:00 -0400</pubDate>
+            <sparkle:version>333</sparkle:version>
+            <sparkle:shortVersionString>0.9.53</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Notes folders in a chapter.** Keep a chapter's research, to-do list and loose ideas right inside it, where they move with it, without them being part of the book. Control-click a chapter or part in the binder, or click its ⋯ button, and choose **New Notes Folder Inside**. Everything in a notes folder is a note: it isn't exported, printed or shared with the book, counted in the manuscript's words or goals, or listed in the Contents, and it can keep PDFs and other files as the Notes can. A folder dragged from the Notes into the Manuscript now becomes a notes folder rather than a chapter. **Convert to Notes Folder** (in the Project menu and the binder's) takes a chapter out of the book, and **Convert to Chapter** puts it back.
+- **Scrivener's "not included in compile" stays out of the book.** Imported documents and folders Scrivener leaves out of compile now go into notes folders where they were, instead of being exported as part of the book.
+- **Every device needs this version.** Once a project has been saved by this version, earlier versions of Foolscap won't open it, on the Mac or on an iPad or iPhone, so they can't export a notes folder's notes as part of the book. Update Foolscap everywhere you write before opening your projects.
+
+## Fixes
+
+- **A chapter offers New Chapter Inside.** Control-click a chapter or part in the binder, or click its ⋯ button, and choose New Chapter Inside to add a chapter at the end of it, making it a part. Before, the only way to put a chapter inside another was to drag a folder there. Folders in the Notes and Story Bible still offer New Folder Inside.
+
+- **A place holding other places offers New Place Inside.** Control-click Boston in the binder and choose New Place Inside “Boston” to add a neighborhood at the end of the ones it holds, as a folder offers New Character. Before, it offered only New Place Before and After.
+
+- **The Point of View menu lists the other characters alphabetically.** The characters a scene mentions still come first, in the order they first appear; everyone else now follows by name, as in the Cast list, instead of in the Story Bible's order.
+
+- **A quotation mark typed after a dash closes the speech.** Type “Wait— and then a quotation mark, and it now closes: “Wait—”. Before, it came out as an opening mark, as Smart Quotes does after any dash. Where no speech is open, as in *he said—“Wait,”*, it still opens. The same goes for single marks, and for en dashes.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.53/Foolscap-0.9.53.zip" length="22927206" type="application/octet-stream" sparkle:edSignature="Rw58nfXeICc98mLYXewirH9eWcCDLxxUPu4RbS4SACznz8wwmwLyMG0nlGuSix3Ug2xYndSuJ7euRGPqyQd4Cw=="/>
+        </item>
+        <item>
             <title>0.9.52</title>
             <pubDate>Sun, 29 Nov 2026 17:29:26 -0400</pubDate>
             <sparkle:version>327</sparkle:version>
