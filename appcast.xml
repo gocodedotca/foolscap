@@ -3,6 +3,20 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.55</title>
+            <pubDate>Thu, 03 Dec 2026 17:23:06 -0400</pubDate>
+            <sparkle:version>342</sparkle:version>
+            <sparkle:shortVersionString>0.9.55</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixes
+
+- **The text stays put as you edit a list.** Typing or deleting in a list item could make the text jump, by a line or by half the window, when an item above it was guessed to be taller or shorter than it is. It now stays where it was.
+- **The Point of View character menu opens.** After choosing 1st Person in the inspector, a click on Choose Character now and then did nothing until you went to another scene and back.
+- **The cursor shows on a new blank line.** After Return near the bottom of the window, with blank lines or more text below, the cursor could be missing until you typed a letter.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.55/Foolscap-0.9.55.zip" length="23150534" type="application/octet-stream" sparkle:edSignature="m8QLgWA1tOWQ7LM0D0ny3+akn6/jMcoY+R3K7rhl0QFxHOHYOo2zOldggNbHYHTyKH07wNlIwMuByELmY86dCQ=="/>
+        </item>
+        <item>
             <title>0.9.54</title>
             <pubDate>Thu, 03 Dec 2026 06:35:20 -0400</pubDate>
             <sparkle:version>337</sparkle:version>
