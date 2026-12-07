@@ -3,6 +3,25 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.56</title>
+            <pubDate>Mon, 07 Dec 2026 14:02:23 -0400</pubDate>
+            <sparkle:version>347</sparkle:version>
+            <sparkle:shortVersionString>0.9.56</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Book Shape shows word counts.** Faint lines across the chart, with their numbers at the left, mark round numbers of words, so you can read a scene's length at a glance. Move the pointer along the bars and the line under the chart says at once which scene you're on, its words, and its chapter's words and scenes; point at a chapter's title or number for that chapter's words and share of the book.
+
+- **Read Aloud.** Hear your book read to you, to catch what the eye skips. Choose **Revise › Read Aloud** (⌃⌘A) and your Mac reads from the sentence the insertion point is in, or just the lines you've selected. Each word is highlighted as it's said, with its sentence tinted more faintly, and the text scrolls to keep it in view. At the end of a scene it goes on to the next, through the whole Manuscript, until you stop it. A bar at the foot of the pane pauses (Space, or ⌃⌘A again), goes back or forward a sentence (⌃⌥⌘← and ⌃⌥⌘→), sets the speed and the voice, and stops (Esc). Start typing and it stops where you are. Footnote numbers, pictures, tables and citations are left out, and scene breaks are a pause; to hear footnotes too, turn on **Read footnotes** in **Settings › Writing Aids**. It reads in a voice for your book's language, on your Mac, and nothing is sent anywhere. The Mac's starting voices sound robotic: **Get Better Voices…** in the bar's voice menu says where to download free Enhanced and Premium ones.
+- **Names said the way you mean them.** A Story Bible character, place or thing now has a **Say it as** field: type how its name sounds, such as Shuh-VON for Siobhan, and click **Hear It** to check. Read Aloud then says it that way everywhere. Earlier versions of Foolscap, on the Mac, iPad and iPhone, keep what you type there.
+
+## Fixes
+
+- **Every chapter's number shows under Book Shape.** A chapter with only one scene, numbered 10 or higher, showed "…" under its bar instead of its number. It now shows the number.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.56/Foolscap-0.9.56.zip" length="23384626" type="application/octet-stream" sparkle:edSignature="zKKqOcggeJZO7v3qlHnuNvHHGQtmK1HmLaHIqJJvM/dgsKFrREALRRGqP6BfUHPbAUxyCXC0TBfhhpgfSY/SCw=="/>
+        </item>
+        <item>
             <title>0.9.55</title>
             <pubDate>Thu, 03 Dec 2026 17:23:06 -0400</pubDate>
             <sparkle:version>342</sparkle:version>
