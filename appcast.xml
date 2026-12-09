@@ -3,6 +3,23 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.57</title>
+            <pubDate>Wed, 09 Dec 2026 12:44:18 -0400</pubDate>
+            <sparkle:version>360</sparkle:version>
+            <sparkle:shortVersionString>0.9.57</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Quick Reference windows.** Open a scene, note, Story Bible entry, file or chapter in a window of its own, to read or write in beside the project window or on a second screen, while the project window stays with what you're writing. Choose **Go › Open in Quick Reference** (⌥⌘O), Control-click an item in the binder or a card on the corkboard, or press ⌘Return in Open Quickly. The text is the same as in the project window, so typing in either shows in the other at once. A chapter opens as its cards, which open in the same window, with Back and Forward to return. The button at the window's foot opens a side panel with the item's notes and comments. **Keep in Front** floats the window over the project window while you're in Foolscap, and **Show in Project Window** takes you to the item there. When you open the project again on the same Mac, its Quick Reference windows come back where you left them.
+
+## Fixes
+
+- **The word count follows Page Preview.** With a chapter chosen in Page Preview, the status bar went on counting only the scene's words. It now counts the chapter's, after its name, as it does when the chapter is selected in the binder; with the whole manuscript chosen, the manuscript's count beside it says how long the book is.
+- **A Story Bible entry's Name and Also called fields are full size again.** Since the Say it as field was added, the top of a character's, place's or thing's page squeezed those two fields to slivers with their labels hidden. The bar now grows to fit all four rows.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.57/Foolscap-0.9.57.zip" length="23530716" type="application/octet-stream" sparkle:edSignature="wSDUVwXA24u55v/ve7WaJ9A2mxCiVgAu9PPiDoq0Ij9Ln9M0DfQ/Q+vPhPgewaywv8FVvBclo9FBV+oPQCTbCA=="/>
+        </item>
+        <item>
             <title>0.9.56</title>
             <pubDate>Mon, 07 Dec 2026 14:02:23 -0400</pubDate>
             <sparkle:version>347</sparkle:version>
