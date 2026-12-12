@@ -3,6 +3,19 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.59</title>
+            <pubDate>Sat, 12 Dec 2026 11:18:35 -0400</pubDate>
+            <sparkle:version>367</sparkle:version>
+            <sparkle:shortVersionString>0.9.59</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixes
+
+- **Find treats straight and curly quotation marks as the same.** Typing *they'll* in the find bar (⌘F) found only the word with a straight apostrophe, and missed every *they’ll* with a curly one. It now finds both, whichever you type, in a scene and in a chapter shown as text, and so do Find Next, Use Selection for Find and Replace. Search Project already did.
+- **Foolscap no longer quits if fonts change while it lays out pages.** Preparing a preview, a printout or a PDF could, rarely, make Foolscap quit if a font was installed or turned on at that moment, or as the first paperback preview made the book's typefaces ready.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.59/Foolscap-0.9.59.zip" length="23726424" type="application/octet-stream" sparkle:edSignature="FvL9A8e6IfKb1bUVSi7x2I2BbK7Id4QUl3+Dv095JVfsuzhNXGGtbQXfLSGvXLROSbzqc5c7Mnt1NEs3i6SdBg=="/>
+        </item>
+        <item>
             <title>0.9.58</title>
             <pubDate>Fri, 11 Dec 2026 20:23:26 -0400</pubDate>
             <sparkle:version>364</sparkle:version>
