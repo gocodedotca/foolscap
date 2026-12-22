@@ -3,6 +3,25 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.60</title>
+            <pubDate>Tue, 22 Dec 2026 12:04:52 -0400</pubDate>
+            <sparkle:version>374</sparkle:version>
+            <sparkle:shortVersionString>0.9.60</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Text width is in Editor Display.** Click **Aa** at the right end of the format bar to choose Narrow, Medium, Wide or Fill the Window alongside the font, size and line spacing. It's the same setting as **View › Text Width** and **Settings › Editor**.
+- **Characters, places and things a scene mentions are in alphabetical order.** When you choose a scene's cast, places or things, those listed first, under **Mentioned in This Scene** or **In This Scene**, came in the order the scene first names them. They're now by name, like the full list under them. The **Point of View** menu's are too.
+
+## Fixes
+
+- **Add to Project Dictionary shows the first time you right-click an underlined word.** It could be missing from the menu until you'd right-clicked the word a few times.
+- **“Not synced” no longer shows while a save is still uploading.** macOS can report an error while iCloud is uploading a save, even when nothing’s wrong, and if the upload took more than 15 seconds the status bar said **Not synced** until it was done. It now says **Uploading to iCloud…**, and **Not synced** only if the error lasts two minutes. Having no connection to iCloud may take as long to show. Other problems, such as full iCloud storage, are said as soon as before.
+- **A Mac left with a project open no longer saves an older version of a scene over newer writing.** A scene could go back to how it was before a change from your other device came in, with nobody touching it, and that Mac's next save then sent the older words to your other devices as the newest change. You'd see **The document has changed on both devices** and a snapshot “From” that Mac, or the older words could replace the newer ones. Foolscap now puts the newer version back instead. Update Foolscap on each of your Macs, as the one that saves is the one that catches it.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.60/Foolscap-0.9.60.zip" length="23765414" type="application/octet-stream" sparkle:edSignature="ec9Mf26ybhjcdnlhlfgIEl/pNprvBVuMUXJyWuuTf2TRDsjJ1RAYcFgjZVP5WpWM9KO5McLWRlZIBi6aT+RKAw=="/>
+        </item>
+        <item>
             <title>0.9.59</title>
             <pubDate>Sat, 12 Dec 2026 11:18:35 -0400</pubDate>
             <sparkle:version>367</sparkle:version>
