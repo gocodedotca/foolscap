@@ -3,6 +3,36 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.61</title>
+            <pubDate>Sat, 26 Dec 2026 20:57:29 -0400</pubDate>
+            <sparkle:version>380</sparkle:version>
+            <sparkle:shortVersionString>0.9.61</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Fixes
+
+- **A scene or chapter shown as a paperback has its own page numbers.** In Page Preview and when printing with the **Paperback** layout, a scene or chapter on its own was numbered from 1. It now has the page numbers it has in the whole book, on the same left- and right-hand pages, as the other layouts already did.
+- **Replace All, Convert Quotation Marks and Change All stay done.** If one of them returned a scene to the words it had before a change from your other device came in, Foolscap took it for an accident and put the other version back at the next save, without saying so.
+- **Writing from two devices is safer when one has a newer Foolscap.** If both had saved while apart, the Mac with the older version could merge the other's writing into a project it was no longer able to save, and the merged words were lost. It now leaves that version in iCloud until Foolscap is updated.
+- **The Mac checks for your other device's changes before every save,** even when macOS hasn't said there are any, so it can't save over them.
+- **Text that's still on its way isn't taken for deleted.** If a scene's text hadn't arrived from another device when the rest of it had, the scene was emptied. It now keeps the text it had until the new one comes.
+- **Closing a project or quitting says why it can't.** While another device's changes were still downloading, quitting could do nothing at all.
+- **A link, citation or cross-reference goes where it was meant to,** even if a change from another device comes in while you're choosing it.
+- **Scrivener import:** two identical inline footnotes or annotations side by side no longer stop the import or lose the words after them.
+- **Quick Reference:** going Back or Forward while typing a Day or a comment no longer gives it to the wrong scene or loses it, and an item in the Trash has its **Put Back** button.
+- **Print and Share in a Quick Reference window** are about that window's item, not the one in the project window.
+- **Clicking into a name and pressing Return** without changing it no longer clears Redo.
+- **References:** adding a reference while typing in a field shows just the new one.
+- **Binder commands** such as **New Scene** bring the binder back when **Check Spelling in Project** is open, and the outline's Control-click **Status** menu follows changes to your statuses.
+- **Writing Tools:** undoing a change from the other pane can be redone, in the right scene.
+- **Macs that use a Buddhist, Hebrew or other calendar** no longer see a test version as expired, or that calendar's year on the copyright page. If you set a deadline on one, set it again.
+- **Read Aloud** stops when Page Preview, the Timeline or Book Shape takes the place of the text, and **Hear It** pauses it rather than speaking over it.
+- **Importing references** reads BibTeX and RIS files that aren't in UTF-8, so "Müller" keeps its ü, and no longer trips over the invisible mark some programs put at the start of a file.
+- **Citations** keep page numbers such as "12 and 14", "IV, V" and "12f." together when you edit them.
+- **Smaller fixes:** a snapshot chosen while Book Shape is showing now appears; pasting a ticked checklist item into a paragraph leaves no hidden tick; links with unusual spaces in them stay links; and the name, synopsis and other fields above a Story Bible entry no longer put back an old value after you click through them.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.61/Foolscap-0.9.61.zip" length="23907972" type="application/octet-stream" sparkle:edSignature="DM5GotYRkrz9V17wsP0/+750kgkbc3Wu0l8DcEUzVad6x30aooGO9gMP3iiDr8CQ1saRzJNdM8seIwiAR4aqDQ=="/>
+        </item>
+        <item>
             <title>0.9.60</title>
             <pubDate>Tue, 22 Dec 2026 12:04:52 -0400</pubDate>
             <sparkle:version>374</sparkle:version>
