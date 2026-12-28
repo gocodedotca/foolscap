@@ -3,6 +3,24 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.62</title>
+            <pubDate>Sun, 27 Dec 2026 21:26:16 -0400</pubDate>
+            <sparkle:version>383</sparkle:version>
+            <sparkle:shortVersionString>0.9.62</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Alignment buttons.** The format bar has buttons for left, center and right, also in **Format › Alignment** (⌘{, ⌘| and ⌘}). **Right Aligned** is a new paragraph style (⌥⌘9), for a letter's address or date, or a signature. The buttons work in every style: a heading, quote, caption or list item you align keeps its style, and lines on a Dedication page can be aligned too. Alignment is kept when you print and in every export except plain Markdown, and short right-aligned lines in documents you import keep it too.
+- **Return carries on in centered text.** After a Centered or Right Aligned line, Return starts another, so an address can run to several lines. Press Return on an empty line to go back to Body, or in a block quote, to the quote.
+- **Update Foolscap on all your devices.** Projects saved by this version can't be opened by earlier ones, on the Mac, iPad or iPhone.
+
+## Fixes
+
+- **Timeline cards no longer keep showing their day after you scroll.** A card shows its day, **Add Synopsis** and **Add Things** while the pointer is over it, but cards that scrolled past under the pointer could go on showing them. Now only the card under the pointer does, and any you've chosen.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.62/Foolscap-0.9.62.zip" length="23995775" type="application/octet-stream" sparkle:edSignature="6o2H+QZVQDVvx5aNTYJtwksskeBRZ+FIH5v/mJm5+BIHURgHAuCZTEG/FaIHM+NaG2lfPlC/RW2JFDWpY6MCDg=="/>
+        </item>
+        <item>
             <title>0.9.61</title>
             <pubDate>Sat, 26 Dec 2026 20:57:29 -0400</pubDate>
             <sparkle:version>380</sparkle:version>
