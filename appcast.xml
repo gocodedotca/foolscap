@@ -3,6 +3,25 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.63</title>
+            <pubDate>Tue, 29 Dec 2026 11:21:23 -0400</pubDate>
+            <sparkle:version>386</sparkle:version>
+            <sparkle:shortVersionString>0.9.63</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Verse, a new paragraph style (⌥⌘6),** for poems, songs and inscriptions. Return starts the next line, Return on an empty line starts a new stanza, and Return on a second empty line goes back to Body. A line too long for the page goes on underneath a little further in, and verse is never justified. It's kept in print and in every export, and Word documents and Scrivener projects with a style named Verse, Poem, Poetry or Stanza bring it in.
+- **Heading 3, a new paragraph style (⌥⌘9),** a level below Heading 2, for theses and longer non-fiction. It's numbered, listed in the Contents and set as APA, MLA and Chicago papers have that level. Documents you import keep their third-level headings, which used to become Heading 2.
+- **Centered and Right Aligned are no longer in the style menus.** The alignment buttons and **Format › Alignment** do the same thing, so the menus don't need them too. Text you've centered or put at the right stays as it is, and its style is shown as **Body**. Use ⌘| to center and ⌘} to align right: ⌥⌘6 and ⌥⌘9 now give the two new styles.
+- **Update Foolscap on all your devices.** Projects saved by this version can't be opened by earlier ones, on the Mac, iPad or iPhone.
+
+## Fixes
+
+- **A project opens where you left it, even if you moved just after a save.** If you went to another scene, or folded a chapter, within a second of a save and then closed the project, it opened where you were at the save.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.63/Foolscap-0.9.63.zip" length="24040623" type="application/octet-stream" sparkle:edSignature="OPl4EixbLkTJwL0lxqsNurLbZJit0wntNrVtO5MiDOBxg+uDDWFbuctllBPLmlbXuyy1PQEDbUJCrpXAtx+HAQ=="/>
+        </item>
+        <item>
             <title>0.9.62</title>
             <pubDate>Sun, 27 Dec 2026 21:26:16 -0400</pubDate>
             <sparkle:version>383</sparkle:version>
