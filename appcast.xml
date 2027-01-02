@@ -3,6 +3,23 @@
     <channel>
         <title>Foolscap</title>
         <item>
+            <title>0.9.64</title>
+            <pubDate>Sat, 02 Jan 2027 09:34:02 -0400</pubDate>
+            <sparkle:version>389</sparkle:version>
+            <sparkle:shortVersionString>0.9.64</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Changes
+
+- **Book Shape can color by Day.** In **View › Book Shape**, choose **Day** from **Color by** to color each scene by the day of the story it happens on, from gold for the earliest to blue for the latest, with a mark under the bars wherever the day changes.
+- **Book Shape shows what belongs together.** Coloring by **Day**, **Place** or **Point of View**, point at a bar and every scene that shares its day, place or point of view stays bright while the rest fade, dialogue included. The line under the chart adds them up: "Day 6: 7,010 words in 8 scenes", or "Boston: 9,400 words in 14 scenes".
+
+## Fixes
+
+- **The format bar keeps up when you change selected text.** Select some words, or just the period after them, and press ⌘I: the period changed, but the format bar went on showing italic, and anything you typed over the selection came out in italics. The same went for bold, underline, strikethrough and highlights.
+]]></description>
+            <enclosure url="https://github.com/gocodedotca/foolscap/releases/download/v0.9.64/Foolscap-0.9.64.zip" length="24103862" type="application/octet-stream" sparkle:edSignature="I6c/nnrRio6HwGEI0FcB4JmWIHx8JkUJIL0seArhW3tbBdm3MNGevpx8vxdQyLgwvTKvV3xsHbivmfszEiEZBg=="/>
+        </item>
+        <item>
             <title>0.9.63</title>
             <pubDate>Tue, 29 Dec 2026 11:21:23 -0400</pubDate>
             <sparkle:version>386</sparkle:version>
